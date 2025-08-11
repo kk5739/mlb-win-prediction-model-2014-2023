@@ -36,16 +36,6 @@ The final model achieved **RMSE ≈ 4.59 wins** and **Adjusted R² ≈ 0.942**, 
 
 ---
 
-## 📈 Figures
-
-**Average Runs per Game by Year**
-![Average Runs by Year](avg_runs_by_year.png)
-
-**Predicted Wins vs Actual (2014–2023)**
-![Predicted vs Actual Wins](predicted_vs_actual.png)
-
----
-
 ## 🔍 Next Steps
 - Implement **regularization** (ridge/LASSO).
 - Incorporate park factors and fixed effects.
